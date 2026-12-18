@@ -12,3 +12,4 @@ response = client.messages.create(
 
 print(response.content[0].text)
 print("Tokens used:", response.usage.input_tokens, "in,", response.usage.output_tokens, "out")
+print(response.stop_reason)
